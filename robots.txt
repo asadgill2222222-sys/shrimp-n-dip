@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrimp-n-dip.vercel.app/sitemap.xml
